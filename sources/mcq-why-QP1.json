@@ -1,0 +1,102 @@
+[
+  {
+    "paper": "QP1",
+    "number": 1,
+    "why": "Herzberg's theory explains job motivation through hygiene factors and motivators. Deming, Juran and Crosby each gave a theory of quality management, so Herzberg is the odd one out."
+  },
+  {
+    "paper": "QP1",
+    "number": 2,
+    "why": "Kaizen is the Japanese practice of making small, steady improvements to processes every day. Cost reduction may follow, but it is a result, not the purpose."
+  },
+  {
+    "paper": "QP1",
+    "number": 3,
+    "why": "Taiichi Ohno developed Just In Time at Toyota so that parts arrive only when the next step needs them. This cuts inventory and exposes waste. Six Sigma came later, and PDCA is Deming's cycle."
+  },
+  {
+    "paper": "QP1",
+    "number": 4,
+    "why": "5S is a workplace organisation method. Its five steps are sort, set in order, shine, standardise and sustain, which keep the work area clean and easy to use."
+  },
+  {
+    "paper": "QP1",
+    "number": 5,
+    "why": "The seven QC tools are the histogram, Pareto diagram, scatter diagram, check sheet, control chart, cause-and-effect diagram and flowchart. Six Sigma is a full improvement methodology, not one of the seven tools."
+  },
+  {
+    "paper": "QP1",
+    "number": 6,
+    "why": "Maslow arranged human needs in a hierarchy, from basic safety and belonging up to self-actualisation. Herzberg instead separates factors that cause dissatisfaction from those that create satisfaction."
+  },
+  {
+    "paper": "QP1",
+    "number": 7,
+    "why": "ISO 9000 is the family of standards for quality management systems. It sets requirements for how an organisation documents and controls its processes so quality stays consistent."
+  },
+  {
+    "paper": "QP1",
+    "number": 8,
+    "why": "Kaizen means change for the better, so it stands for continuous improvement. Kanban is a pull signal, jidoka means stopping when a defect appears, and muda means waste."
+  },
+  {
+    "paper": "QP1",
+    "number": 9,
+    "why": "A matrix diagram places two sets of factors in rows and columns and marks the strength of each relationship in the cells. It shows where one factor affects several others, which guides where to focus."
+  },
+  {
+    "paper": "QP1",
+    "number": 10,
+    "why": "DMAIC stands for Define, Measure, Analyze, Improve and Control. The Measure step collects data on the current process, so the baseline is known before changes begin."
+  },
+  {
+    "paper": "QP1",
+    "number": 11,
+    "why": "FMECA lists the ways a part can fail, then judges the effect and criticality of each failure. That lets the team rank the risks and fix the most serious failure modes first."
+  },
+  {
+    "paper": "QP1",
+    "number": 12,
+    "why": "Failure Mode Analysis studies how each step of a process can fail, what the effect will be, and how likely it is. That makes it the option that directly examines process risk."
+  },
+  {
+    "paper": "QP1",
+    "number": 13,
+    "why": "The Weibull distribution fits a wide range of failure patterns because its shape parameter can model decreasing, constant or increasing failure rates. That flexibility makes it the usual choice for life data."
+  },
+  {
+    "paper": "QP1",
+    "number": 14,
+    "why": "Redundancy adds a second path or unit so the system keeps working when one part fails. The system then fails only if enough of the redundant units fail together, which raises reliability."
+  },
+  {
+    "paper": "QP1",
+    "number": 15,
+    "why": "Accelerated life testing runs a product under harsher stress, such as higher temperature or load, so failures appear in a short time. The results are then used to estimate life under normal use."
+  },
+  {
+    "paper": "QP1",
+    "number": 16,
+    "why": "In active redundancy the standby unit is ready to take over at once when the main unit fails. A backup generator is the standard example. A spare tire waits stored until it is fitted."
+  },
+  {
+    "paper": "QP1",
+    "number": 17,
+    "why": "MTTR is Mean Time To Repair. It is the average time needed to find a fault, fix it and return the equipment to service, so it measures how quickly maintenance restores operation."
+  },
+  {
+    "paper": "QP1",
+    "number": 18,
+    "why": "Maintenance is grouped by when work is done: preventive on a schedule, predictive from measured condition, and reactive after a breakdown. Zero maintenance is not a recognised strategy."
+  },
+  {
+    "paper": "QP1",
+    "number": 19,
+    "why": "OEE combines availability, performance and quality into one measure of how well equipment actually produces. Losses from breakdowns, slow running and defects all reduce it."
+  },
+  {
+    "paper": "QP1",
+    "number": 20,
+    "why": "Condition monitoring checks signals such as vibration or temperature on a fixed schedule. A rising trend warns of wear, so the fault can be repaired before the machine breaks down."
+  }
+]

@@ -1,0 +1,797 @@
+[
+ {
+  "paper": "QP1",
+  "number": 1,
+  "question": "Which of the following is NOT a quality management theory?",
+  "options": [
+   "Deming's Theory",
+   "Juran's Theory",
+   "Herzberg's Theory",
+   "Crosby's Theory"
+  ],
+  "official": 2,
+  "topic": "Definition of quality",
+  "note": "Herzberg is a motivation theory, not a quality management theory."
+ },
+ {
+  "paper": "QP1",
+  "number": 2,
+  "question": "What is the primary objective of Kaizen in TQM?",
+  "options": [
+   "Reduce production costs",
+   "Continuous improvement",
+   "Maximize product defects",
+   "Increase product weight"
+  ],
+  "official": 1,
+  "topic": "Kaizen"
+ },
+ {
+  "paper": "QP1",
+  "number": 3,
+  "question": "Which quality tool was introduced by Taiichi Ohno in the Toyota Production System?",
+  "options": [
+   "JIT",
+   "Six Sigma",
+   "TQM",
+   "PDCA"
+  ],
+  "official": 0,
+  "topic": "JIT"
+ },
+ {
+  "paper": "QP1",
+  "number": 4,
+  "question": "What does the \"5S\" methodology focus on?",
+  "options": [
+   "Supply chain management",
+   "Workplace organization",
+   "Financial analysis",
+   "Employee training"
+  ],
+  "official": 1,
+  "topic": "5S Principles"
+ },
+ {
+  "paper": "QP1",
+  "number": 5,
+  "question": "Which of the following is NOT a 7 QC tool?",
+  "options": [
+   "Histogram",
+   "Pareto Diagram",
+   "Scatter Diagram",
+   "Six Sigma"
+  ],
+  "official": 3,
+  "topic": "Seven QC tools"
+ },
+ {
+  "paper": "QP1",
+  "number": 6,
+  "question": "Which theory of motivation emphasizes a hierarchy of needs?",
+  "options": [
+   "Herzberg's Theory",
+   "Maslow's Theory",
+   "Juran's Theory",
+   "Ishikawa's Theory"
+  ],
+  "official": 1,
+  "topic": "Maslow's hierarchy of needs"
+ },
+ {
+  "paper": "QP1",
+  "number": 7,
+  "question": "What does ISO 9000 focus on?",
+  "options": [
+   "Process improvement",
+   "Quality management system",
+   "Cost reduction",
+   "Employee motivation"
+  ],
+  "official": 1,
+  "topic": "ISO9000 Quality system"
+ },
+ {
+  "paper": "QP1",
+  "number": 8,
+  "question": "Which of the following represents a continuous improvement in Japanese?",
+  "options": [
+   "Kaizen",
+   "Kanban",
+   "Jidoka",
+   "Muda"
+  ],
+  "official": 0,
+  "topic": "Kaizen"
+ },
+ {
+  "paper": "QP1",
+  "number": 9,
+  "question": "Which of the following tools is used to analyze relationships between different factors?",
+  "options": [
+   "Matrix Diagram",
+   "Check Sheet",
+   "Scatter Diagram",
+   "Histogram"
+  ],
+  "official": 0,
+  "topic": "Matrix diagram"
+ },
+ {
+  "paper": "QP1",
+  "number": 10,
+  "question": "What does the 'M' stand for in DMAIC of Six Sigma?",
+  "options": [
+   "Measure",
+   "Monitor",
+   "Maintain",
+   "Manage"
+  ],
+  "official": 0,
+  "topic": "Define-Measure-Analyze-Improve-Control (DMAIC)"
+ },
+ {
+  "paper": "QP1",
+  "number": 11,
+  "question": "What is the purpose of FMECA?",
+  "options": [
+   "Identify and analyze failure modes",
+   "Increase production",
+   "Improve supplier relations",
+   "Reduce production time"
+  ],
+  "official": 0,
+  "topic": "Failure Mode Effects and Criticality Analysis (FMECA)"
+ },
+ {
+  "paper": "QP1",
+  "number": 12,
+  "question": "Which tool is used for analyzing risks in a process?",
+  "options": [
+   "Arrow Diagram",
+   "Matrix Diagram",
+   "Failure Mode Analysis",
+   "Pareto Chart"
+  ],
+  "official": 2,
+  "topic": "Failure Mode Effects and Criticality Analysis (FMECA)"
+ },
+ {
+  "paper": "QP1",
+  "number": 13,
+  "question": "Which distribution is commonly used in reliability engineering?",
+  "options": [
+   "Normal Distribution",
+   "Weibull Distribution",
+   "Binomial Distribution",
+   "Poisson Distribution"
+  ],
+  "official": 1,
+  "topic": "Weibull model"
+ },
+ {
+  "paper": "QP1",
+  "number": 14,
+  "question": "Redundancy in system reliability helps in:",
+  "options": [
+   "Increasing failure rates",
+   "Improving system reliability",
+   "Reducing product cost",
+   "Eliminating product defects"
+  ],
+  "official": 1,
+  "topic": "Redundancy"
+ },
+ {
+  "paper": "QP1",
+  "number": 15,
+  "question": "What is the purpose of accelerated life testing?",
+  "options": [
+   "Simulate real-world usage faster",
+   "Reduce production time",
+   "Eliminate all defects",
+   "Lower material costs"
+  ],
+  "official": 0,
+  "topic": "Accelerated Life Testing"
+ },
+ {
+  "paper": "QP1",
+  "number": 16,
+  "question": "Which is an example of an active redundancy system?",
+  "options": [
+   "Backup generator",
+   "Spare tire",
+   "Insurance policy",
+   "Employee training"
+  ],
+  "official": 0,
+  "topic": "Redundancy"
+ },
+ {
+  "paper": "QP1",
+  "number": 17,
+  "question": "What does MTTR stand for in reliability engineering?",
+  "options": [
+   "Mean Time to Reproduce",
+   "Mean Time to Repair",
+   "Mean Time to Reduce",
+   "Mean Time to Report"
+  ],
+  "official": 1,
+  "topic": "Mean time to repair (MTTR)"
+ },
+ {
+  "paper": "QP1",
+  "number": 18,
+  "question": "Which of the following is NOT a type of maintenance strategy?",
+  "options": [
+   "Preventive Maintenance",
+   "Predictive Maintenance",
+   "Reactive Maintenance",
+   "Zero Maintenance"
+  ],
+  "official": 3,
+  "topic": "Types of maintenance strategy"
+ },
+ {
+  "paper": "QP1",
+  "number": 19,
+  "question": "Which of the following is a key indicator of equipment efficiency in TPM?",
+  "options": [
+   "Overall Equipment Effectiveness (OEE)",
+   "Production Output Rate (POR)",
+   "Machine Failure Index (MFI)",
+   "Manufacturing Defect Ratio (MDR)"
+  ],
+  "official": 0,
+  "topic": "Total Productive Maintenance (TPM)"
+ },
+ {
+  "paper": "QP1",
+  "number": 20,
+  "question": "What is the primary goal of periodic condition monitoring?",
+  "options": [
+   "Predict failures before they occur",
+   "Increase maintenance costs",
+   "Reduce employee workload",
+   "Decrease product lifespan"
+  ],
+  "official": 0,
+  "topic": "Periodic condition monitoring, Continuous condition monitoring"
+ },
+ {
+  "paper": "QP2",
+  "number": 1,
+  "question": "What are the three components of Juran's Quality Trilogy",
+  "options": [
+   "Control, measurement, and specification",
+   "Planning, control, and improvement",
+   "Design, execution, and feedback",
+   "Leadership, process, and customer satisfaction"
+  ],
+  "official": 1,
+  "topic": "Juran and Crosby theories"
+ },
+ {
+  "paper": "QP2",
+  "number": 2,
+  "question": "In Deming's philosophy, the primary cause of quality issues in an organization is",
+  "options": [
+   "Poor employee performance",
+   "Lack of customer feedback",
+   "Variation in processes and systems",
+   "Limited technological advancements"
+  ],
+  "official": 2,
+  "topic": "Deming's theory"
+ },
+ {
+  "paper": "QP2",
+  "number": 3,
+  "question": "Taguchi's philosophy emphasizes minimizing which of the following",
+  "options": [
+   "Production cost",
+   "External failures",
+   "Variability and deviations from target values",
+   "Design complexity"
+  ],
+  "official": 2,
+  "topic": "Taguchi and Ishikawa theories"
+ },
+ {
+  "paper": "QP2",
+  "number": 4,
+  "question": "What is the primary goal of Lean principles?",
+  "options": [
+   "To reduce employee turnover",
+   "To increase product variety",
+   "To maximize value by eliminating waste",
+   "To focus on customer satisfaction only"
+  ],
+  "official": 2,
+  "topic": "LEAN"
+ },
+ {
+  "paper": "QP2",
+  "number": 5,
+  "question": "Identify the primary purpose of addressing customer complaints",
+  "options": [
+   "To identify and correct issues that affect customer satisfaction",
+   "To satisfy regulatory requirements",
+   "To lower the cost of production",
+   "To prevent customer feedback"
+  ],
+  "official": 0,
+  "topic": "Customer complaints"
+ },
+ {
+  "paper": "QP2",
+  "number": 6,
+  "question": "Which of the following is the most effective way to retain customers?",
+  "options": [
+   "Offering frequent discounts",
+   "Providing excellent customer service and value",
+   "Constantly changing product offerings",
+   "Ignoring customer feedback"
+  ],
+  "official": 1,
+  "topic": "Customer retention"
+ },
+ {
+  "paper": "QP2",
+  "number": 7,
+  "question": "Find the main purpose of the ISO 9000 quality management system.",
+  "options": [
+   "To reduce the cost of production",
+   "To ensure consistency in the delivery of quality products and services",
+   "To establish international sales channels",
+   "To measure the financial performance of an organization"
+  ],
+  "official": 1,
+  "topic": "ISO9000 Quality system"
+ },
+ {
+  "paper": "QP2",
+  "number": 8,
+  "question": "Which of the following can negatively impact customer satisfaction?",
+  "options": [
+   "High-quality products",
+   "Friendly customer service",
+   "Slow response times or poor customer service",
+   "Offering personalized solutions to customers"
+  ],
+  "official": 2,
+  "topic": "Customer Satisfaction"
+ },
+ {
+  "paper": "QP2",
+  "number": 9,
+  "question": "Which of the following is the most commonly used index in process capability studies?",
+  "options": [
+   "Cp",
+   "Cpk",
+   "Pp",
+   "Sigma Level"
+  ],
+  "official": 1,
+  "topic": "Process Capability Study",
+  "note": "Cpk is the index most used because it centres the spread on the target as well as measuring width."
+ },
+ {
+  "paper": "QP2",
+  "number": 10,
+  "question": "Find a key benefit of implementing Single Minute Exchange of Dies (SMED) in a manufacturing process.",
+  "options": [
+   "To reduce the overall manufacturing cost",
+   "To reduce the time taken to changeover from one product to another",
+   "To improve the quality of products produced",
+   "To increase production speed"
+  ],
+  "official": 1,
+  "topic": "SMED"
+ },
+ {
+  "paper": "QP2",
+  "number": 11,
+  "question": "What does the term \"Poka Yoke\" mean?",
+  "options": [
+   "A process for detecting defects after production",
+   "A system for minimizing process variability",
+   "A mistake-proofing mechanism designed to prevent human errors",
+   "A method for analyzing defects in the production process"
+  ],
+  "official": 2,
+  "topic": "Poka-yoke"
+ },
+ {
+  "paper": "QP2",
+  "number": 12,
+  "question": "Identify the primary goal of Six Sigma.",
+  "options": [
+   "To increase production speed",
+   "To improve quality by eliminating defects and variations",
+   "To reduce the number of employees in a manufacturing plant",
+   "To increase product complexity"
+  ],
+  "official": 1,
+  "topic": "Introduction to Six Sigma"
+ },
+ {
+  "paper": "QP2",
+  "number": 13,
+  "question": "System reliability for components kept in series _______ as the number of components increases",
+  "options": [
+   "Increases",
+   "Decreases",
+   "Remains unchanged",
+   "Cannot not be determined"
+  ],
+  "official": 1,
+  "topic": "Problems in Series"
+ },
+ {
+  "paper": "QP2",
+  "number": 14,
+  "question": "What does the graph of 'bath tub curve' represent?",
+  "options": [
+   "Failure rate v/s Mean",
+   "Failure rate v/s Time",
+   "Failure rate v/s Distance",
+   "Failure rate v/s Velocity"
+  ],
+  "official": 1,
+  "topic": "Hazard models"
+ },
+ {
+  "paper": "QP2",
+  "number": 15,
+  "question": "Which statistical tool is commonly used in reliability engineering to analyze failure data and predict future failures?",
+  "options": [
+   "Control charts",
+   "Pareto analysis",
+   "Weibull analysis",
+   "Fishbone diagram"
+  ],
+  "official": 2,
+  "topic": "Weibull model"
+ },
+ {
+  "paper": "QP2",
+  "number": 16,
+  "question": "Which reliability technique evaluates the effect of environmental factors on the performance and longevity of a system?",
+  "options": [
+   "Weibull analysis",
+   "Accelerated life testing",
+   "Reliability growth testing",
+   "HALT (Highly Accelerated Life Test)"
+  ],
+  "official": 1,
+  "topic": "Accelerated Life Testing",
+  "note": "Accelerated life testing and HALT both accelerate time. The official key picks ALT because the question is about environmental effects."
+ },
+ {
+  "paper": "QP2",
+  "number": 17,
+  "question": "Find the reliability parameter that measures the time required to restore a system or component to operational status after a failure.",
+  "options": [
+   "Mean time to failure",
+   "Mean time to repair",
+   "Mean time between failure",
+   "Availability"
+  ],
+  "official": 1,
+  "topic": "Mean time to repair (MTTR)"
+ },
+ {
+  "paper": "QP2",
+  "number": 18,
+  "question": "____________ aims to prevent failures before they occur by regularly replacing components.",
+  "options": [
+   "Corrective maintenance",
+   "Reactive maintenance",
+   "Predictive maintenance",
+   "Preventive maintenance"
+  ],
+  "official": 3,
+  "topic": "Types of maintenance strategy"
+ },
+ {
+  "paper": "QP2",
+  "number": 19,
+  "question": "Which reliability parameter is defined as the probability that a system will be operational at a given point in time?",
+  "options": [
+   "Mean time to repair",
+   "Mean time to before failure",
+   "Availability",
+   "Reliability"
+  ],
+  "official": 3,
+  "topic": "Introduction to Availability and Maintainability",
+  "note": "Official key marks Reliability. Probability of being operational at a point in time is availability. Answer C.",
+  "keyError": true
+ },
+ {
+  "paper": "QP2",
+  "number": 20,
+  "question": "__________ is the ability of a system to be restored to operational status within a specified time after a failure occurs.",
+  "options": [
+   "Maintainability",
+   "Availability",
+   "Reliability",
+   "Resilience"
+  ],
+  "official": 0,
+  "topic": "Introduction to Availability and Maintainability"
+ },
+ {
+  "paper": "QP3",
+  "number": 1,
+  "question": "Find with is not related to Kaizen",
+  "options": [
+   "Kanban",
+   "Include waster activity in the process",
+   "Quality circle",
+   "Just in time manufacturing"
+  ],
+  "official": 0,
+  "topic": "Kaizen"
+ },
+ {
+  "paper": "QP3",
+  "number": 2,
+  "question": "Dr. Genichi Taguchi proposed that quality losses vary as the",
+  "options": [
+   "Square of the deviation from the upper specification limit",
+   "square root of the deviation from the target",
+   "Square of the deviation form the target",
+   "Square of the deviation from the lower control limit"
+  ],
+  "official": 2,
+  "topic": "Taguchi Loss function"
+ },
+ {
+  "paper": "QP3",
+  "number": 3,
+  "question": "The quality definition \"fitness for use\" proposed by",
+  "options": [
+   "Philip crosby",
+   "Joseph Juran",
+   "Dr. Genichi Taguchi",
+   "Dr. Edward Deming"
+  ],
+  "official": 2,
+  "topic": "Juran and Crosby theories",
+  "note": "Official key marks Taguchi. The fitness-for-use definition is Juran. Answer B.",
+  "keyError": true
+ },
+ {
+  "paper": "QP3",
+  "number": 4,
+  "question": "Dr. Genichi Taguchi estimated that 80 percent of all defective products were made because of",
+  "options": [
+   "Poor manufacturing practices",
+   "Improper inspection",
+   "unskilled workers",
+   "bad product design"
+  ],
+  "official": 0,
+  "topic": "Taguchi and Ishikawa theories",
+  "note": "Official key marks poor manufacturing practices. Taguchi’s own line is that most quality problems start in design, so bad product design is the intended answer. Answer D."
+ },
+ {
+  "paper": "QP3",
+  "number": 5,
+  "question": "Find the histogram that represents a normal distribution",
+  "options": [
+   "Comb",
+   "Bell-shaped",
+   "plateau",
+   "skewed"
+  ],
+  "official": 1,
+  "topic": "Histograms"
+ },
+ {
+  "paper": "QP3",
+  "number": 6,
+  "question": "Two variables, P and Q, are related. Variable P increases or decreases with Q. Which of the following QC tools could best be used to graphically illustrate this relationship?",
+  "options": [
+   "control chart",
+   "histogram",
+   "check sheet",
+   "Scatter diagram"
+  ],
+  "official": 3,
+  "topic": "Scatter diagrams"
+ },
+ {
+  "paper": "QP3",
+  "number": 7,
+  "question": "The two factor theory is based on which factors?",
+  "options": [
+   "Self - actualisation and status quotient",
+   "Hygiene and behavioural",
+   "honesty and gratitude",
+   "Safety and self - esteem"
+  ],
+  "official": 1,
+  "topic": "Herzberg theory"
+ },
+ {
+  "paper": "QP3",
+  "number": 8,
+  "question": "ISO 9000 determines",
+  "options": [
+   "The procedure used for quality control",
+   "Performance of suppliers regarding quality",
+   "Infrequent causes of variation",
+   "If the company practices its written procedures"
+  ],
+  "official": 3,
+  "topic": "ISO9000 Quality system"
+ },
+ {
+  "paper": "QP3",
+  "number": 9,
+  "question": "The seven basic quality tools focus on the __________ aspect and the new seven management tools focus on the ______ aspect.",
+  "options": [
+   "Numerical, quantitative",
+   "Quantitative, numerical",
+   "Quantitative, qualitative",
+   "Qualitative, quantitative"
+  ],
+  "official": 2,
+  "topic": "Seven QC tools",
+  "note": "The seven QC tools are the quantitative analysis tools. The new seven management tools are the qualitative planning tools."
+ },
+ {
+  "paper": "QP3",
+  "number": 10,
+  "question": "Find the only new seven management tool that employs numerical data and produces numerical results.",
+  "options": [
+   "Tree diagram",
+   "Affinity diagram",
+   "Relationship diagram",
+   "Matrix Data Analysis diagram"
+  ],
+  "official": 3,
+  "topic": "Matrix data analysis diagram"
+ },
+ {
+  "paper": "QP3",
+  "number": 11,
+  "question": "Identify which is not an output of arrow diagram",
+  "options": [
+   "To show the paths to complete a project",
+   "To display graphically simultaneous activities",
+   "To calculate the mean, median and mode of a sample data",
+   "To find the shortest time possible for the project"
+  ],
+  "official": 2,
+  "topic": "Arrow diagram",
+  "note": "Arrow diagrams give paths, simultaneous activities and the shortest project time. Mean, median and mode is a statistics job, not an arrow diagram."
+ },
+ {
+  "paper": "QP3",
+  "number": 12,
+  "question": "In an FMEA, the Risk Priority Number is calculated by multiplying:",
+  "options": [
+   "Risk, Priority and the Assigned Number",
+   "Severity, Potential and Impact",
+   "Severity, Occurrence and Detection",
+   "Cycle Time, Change-over Time and First Pass Yield"
+  ],
+  "official": 2,
+  "topic": "Failure Mode Effects and Criticality Analysis (FMECA)"
+ },
+ {
+  "paper": "QP3",
+  "number": 13,
+  "question": "____________ indicates the probability that a system will perform its intended function without failure for a specified time period",
+  "options": [
+   "castability",
+   "formability",
+   "Reliability",
+   "weldability"
+  ],
+  "official": 2,
+  "topic": "Probabilistic nature of failures"
+ },
+ {
+  "paper": "QP3",
+  "number": 14,
+  "question": "Which of the following is a measure of system reliability over a specified time period?",
+  "options": [
+   "Mean time between failure",
+   "Mean time to repair",
+   "Maintainability",
+   "Availability"
+  ],
+  "official": 0,
+  "topic": "Mean time between failures",
+  "note": "Official key marks MTBF. Availability is also a measure over a time period, so treat both as possible and quote MTBF first."
+ },
+ {
+  "paper": "QP3",
+  "number": 15,
+  "question": "Which statistical tool is used in reliability engineering to evaluate failure data and predict future failures?",
+  "options": [
+   "control charts",
+   "Histogram",
+   "Pareto analysis",
+   "Weibull analysis"
+  ],
+  "official": 2,
+  "topic": "Weibull model",
+  "note": "Official key marks Pareto analysis. Weibull analysis is the standard tool for failure data. The same question in the May 2025 paper is keyed to Weibull. Answer D.",
+  "keyError": true
+ },
+ {
+  "paper": "QP3",
+  "number": 16,
+  "question": "Find the reliability technique that evaluates the effect of environmental factors on the performance and longevity of a system",
+  "options": [
+   "Weibull analysis",
+   "Accelerated life testing",
+   "Reliability growth testing",
+   "HALT (Highly Accelerated Life Test)"
+  ],
+  "official": 1,
+  "topic": "Accelerated Life Testing"
+ },
+ {
+  "paper": "QP3",
+  "number": 17,
+  "question": "How does the product quality change after implementing the TQM philosophy",
+  "options": [
+   "Increases",
+   "We cannot comment on product quality",
+   "Remains the same",
+   "Decreases"
+  ],
+  "official": 0,
+  "topic": "Phases of TQM implementation"
+ },
+ {
+  "paper": "QP3",
+  "number": 18,
+  "question": "Which maintenance technique is carried out prior to the occurrence of failure or breakdown of equipment?",
+  "options": [
+   "Breakdown maintenance",
+   "Routine maintenance",
+   "Preventive maintenance",
+   "Random maintenance"
+  ],
+  "official": 2,
+  "topic": "Types of maintenance strategy"
+ },
+ {
+  "paper": "QP3",
+  "number": 19,
+  "question": "The ability of a system to be restored to operational status within a specified time after a failure occurs",
+  "options": [
+   "Reliability",
+   "Availability",
+   "maintainability",
+   "Resilience"
+  ],
+  "official": 1,
+  "topic": "Introduction to Availability and Maintainability",
+  "note": "Official key marks Availability. Restoring a system after a failure is maintainability. The same wording in the May 2025 paper is keyed to maintainability. Answer C.",
+  "keyError": true
+ },
+ {
+  "paper": "QP3",
+  "number": 20,
+  "question": "Identify the parameter that measures the time required to restore a system or component to operational status after a failure",
+  "options": [
+   "Mean time to failure",
+   "Mean time to repair",
+   "Mean time between failure",
+   "Availability"
+  ],
+  "official": 1,
+  "topic": "Mean time to repair (MTTR)"
+ }
+]
