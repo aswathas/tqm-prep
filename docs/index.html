@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>21MEO104T — last-minute prep</title>
+<meta name="description" content="Two-hour crash plan, the 10-question shortlist with full answers, the exam topics with diagrams, the formula sheet and all 60 Part A MCQs." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="code">21MEO104T</span>
+    <span class="name">TQM and Reliability — last-minute prep</span>
+  </div>
+  <div class="clock">
+    <span id="clock" aria-live="polite">2:00:00</span>
+    <button id="clock-toggle" type="button">Start</button>
+    <button id="clock-reset" type="button" class="ghost">Reset</button>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <button type="button" data-tab="plan" class="on">Plan</button>
+  <button type="button" data-tab="shortlist">Shortlist</button>
+  <button type="button" data-tab="topics">Topics</button>
+  <button type="button" data-tab="formulas">Formulas</button>
+  <button type="button" data-tab="quiz">Quiz</button>
+  <button type="button" data-tab="pdfs">PDFs</button>
+</nav>
+
+<main>
+  <section id="plan" class="tab on">
+    <p class="lead">Two hours on the clock. Follow the blocks in order, cover each one, say it out loud.</p>
+    <div id="crash" class="md"></div>
+  </section>
+
+  <section id="shortlist" class="tab">
+    <p class="lead">The ten most probable questions, one full answer each. Read a point, cover it, say it back.</p>
+    <div id="shortlist-md" class="md"></div>
+  </section>
+
+  <section id="topics" class="tab">
+    <p class="lead">The thirteen topics the papers ask for, with a diagram, a worked example and a recall prompt.</p>
+    <div id="topic-filter" class="chips"></div>
+    <div id="topics-list"></div>
+  </section>
+
+  <section id="formulas" class="tab">
+    <p class="lead">Say each formula, cover it, write it from memory.</p>
+    <div id="formulas-list" class="cards"></div>
+  </section>
+
+  <section id="quiz" class="tab">
+    <p class="lead">All 60 Part A questions. Tap an option to check yourself.</p>
+    <div class="quiz-bar">
+      <span id="quiz-score">0 right of 0 tried</span>
+      <button id="quiz-reset" type="button" class="ghost">Reset quiz</button>
+    </div>
+    <div id="quiz-list"></div>
+  </section>
+
+  <section id="pdfs" class="tab">
+    <p class="lead">The same material as PDFs, for printing or offline reading.</p>
+    <div id="pdf-list" class="cards"></div>
+    <p class="fine">Independent, student-made study aid. Not affiliated with or endorsed by SRMIST.</p>
+  </section>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
